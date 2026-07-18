@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROOT — Digital Ecosystems for Colombo Businesses</title>
+<meta name="description" content="ROOT is a Colombo-based digital agency building websites, brands, and digital ecosystems for Sri Lankan businesses that want to grow online.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%2300B894%22>◆</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.preloader{ display:none; }</style></noscript>
+</head>
+<body>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">ROOT</div>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">◆</span>ROOT<span class="brand-dot">.</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#roots" class="nav-link">Our Roots</a>
+      <a href="#team" class="nav-link">Team</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-primary btn-magnetic nav-cta">
+        <span>Start Your Project</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-nav">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#roots" class="mobile-link">Our Roots</a>
+    <a href="#team" class="mobile-link">Team</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </nav>
+  <a href="#contact" class="btn btn-primary mobile-cta">Start Your Project</a>
+  <div class="mobile-menu-footer">Colombo, Sri Lanka</div>
+</div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="badge fade-up">
+        <span class="badge-dot"></span>
+        Based in Colombo, Trusted Islandwide
+      </div>
+
+      <h1 class="hero-title fade-up" style="--delay:1">
+        We Don't Just Build Websites.<br>
+        We Build <span class="text-gradient">Digital Ecosystems.</span>
+      </h1>
+
+      <p class="hero-subtitle fade-up" style="--delay:2">
+        For restaurants, retailers, and service businesses across Colombo — ROOT designs the
+        websites, brands, and booking systems that turn online searches into customers
+        walking through your door.
+      </p>
+
+      <div class="hero-actions fade-up" style="--delay:3">
+        <a href="#contact" class="btn btn-primary btn-magnetic btn-lg">
+          <span>Start Your Project</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#roots" class="btn btn-ghost btn-lg">
+          <span>See Our Process</span>
+        </a>
+      </div>
+
+      <div class="hero-stats fade-up" style="--delay:4">
+        <div class="hero-stat">
+          <span class="hero-stat-num" data-count="70">0</span><span class="hero-stat-suffix">%</span>
+          <span class="hero-stat-label">of customers search online before visiting</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num" data-count="24">0</span><span class="hero-stat-suffix">/7</span>
+          <span class="hero-stat-label">your digital storefront never closes</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num" data-count="3">0</span><span class="hero-stat-suffix">x</span>
+          <span class="hero-stat-label">more inquiries with a real online presence</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#services" class="scroll-cue" aria-label="Scroll down">
+      <span class="scroll-cue-line"></span>
+      <span class="scroll-cue-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Web Design</span><span>•</span><span>Brand Identity</span><span>•</span>
+      <span>E-Commerce</span><span>•</span><span>SEO &amp; Growth</span><span>•</span>
+      <span>Booking Systems</span><span>•</span><span>Social Presence</span><span>•</span>
+      <span>Web Design</span><span>•</span><span>Brand Identity</span><span>•</span>
+      <span>E-Commerce</span><span>•</span><span>SEO &amp; Growth</span><span>•</span>
+      <span>Booking Systems</span><span>•</span><span>Social Presence</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ============ WHY ONLINE (CONVERSION) ============ -->
+  <section class="section why-section" id="why">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">The Reality</span>
+        <h2 class="section-title">Why Going Online <span class="text-gradient">Drives Foot Traffic</span></h2>
+        <p class="section-desc">
+          Your next customer already decided how they choose businesses — a search, a scroll,
+          a quick look at reviews. If you're not there, they choose someone who is.
+        </p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card fade-up" style="--delay:0">
+          <div class="stat-card-num"><span data-count="70">0</span>%</div>
+          <div class="stat-card-label">of Sri Lankan consumers search online before choosing where to eat or shop</div>
+          <div class="stat-card-bar"><span style="width:70%"></span></div>
+        </div>
+        <div class="stat-card fade-up" style="--delay:1">
+          <div class="stat-card-num"><span data-count="88">0</span>%</div>
+          <div class="stat-card-label">won't consider a business with no online presence or bad reviews</div>
+          <div class="stat-card-bar"><span style="width:88%"></span></div>
+        </div>
+        <div class="stat-card fade-up" style="--delay:2">
+          <div class="stat-card-num"><span data-count="46">0</span>%</div>
+          <div class="stat-card-label">of all Google searches are for local businesses "near me"</div>
+          <div class="stat-card-bar"><span style="width:46%"></span></div>
+        </div>
+        <div class="stat-card fade-up" style="--delay:3">
+          <div class="stat-card-num"><span data-count="3">0</span>x</div>
+          <div class="stat-card-label">more likely to be visited when a business shows up on Google Maps</div>
+          <div class="stat-card-bar"><span style="width:90%"></span></div>
+        </div>
+      </div>
+
+      <div class="why-callout fade-up">
+        <p>
+          Every day your business isn't online, someone in Colombo is choosing your competitor —
+          not because they're better, but because they're <em>visible.</em> ROOT makes sure that's you.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">What We Do</span>
+        <h2 class="section-title">Everything Your Business Needs <span class="text-gradient">To Show Up &amp; Sell</span></h2>
+        <p class="section-desc">
+          From your first Google search to your first online order — we design and build every
+          layer of your digital presence.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card fade-up" style="--delay:0">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 9H21" stroke="currentColor" stroke-width="1.6"/><path d="M8 21H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Web Design &amp; Development</h3>
+          <p>Fast, beautiful, mobile-first websites built to convert visitors into customers — not just look pretty.</p>
+        </div>
+
+        <div class="service-card fade-up" style="--delay:1">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 3C14.5 6 14.5 18 12 21M12 3C9.5 6 9.5 18 12 21M3 12H21" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Logos, colors, and messaging that make your business instantly recognizable and trusted.</p>
+        </div>
+
+        <div class="service-card fade-up" style="--delay:2">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 6H21L19 15H5L3 6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="8" cy="20" r="1.4" stroke="currentColor" stroke-width="1.4"/><circle cx="17" cy="20" r="1.4" stroke="currentColor" stroke-width="1.4"/><path d="M3 6L2 3H1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>E-Commerce &amp; Ordering</h3>
+          <p>Online stores and ordering systems so customers can buy from you 24/7, not just during opening hours.</p>
+        </div>
+
+        <div class="service-card fade-up" style="--delay:3">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M11 4L4 12H11L10 20L20 10H13L11 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>SEO &amp; Local Growth</h3>
+          <p>Get found on Google Search and Maps when Colombo customers search for what you offer.</p>
+        </div>
+
+        <div class="service-card fade-up" style="--delay:4">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4 10H20" stroke="currentColor" stroke-width="1.6"/><path d="M8 3V7M16 3V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Booking &amp; Reservation Systems</h3>
+          <p>Let customers reserve a table or book a service in a few taps — no phone calls needed.</p>
+        </div>
+
+        <div class="service-card fade-up" style="--delay:5">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Social &amp; Content Presence</h3>
+          <p>Consistent, professional social media setup that reinforces the trust your website builds.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR ROOTS (PROCESS / TRUST) ============ -->
+  <section class="section roots-section" id="roots">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Our Process</span>
+        <h2 class="section-title">Our <span class="text-gradient">Roots</span></h2>
+        <p class="section-desc">
+          Every great tree needs strong roots. Here's exactly how we take your business from
+          an idea to a live digital presence — no jargon, no guesswork.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line" aria-hidden="true"><span class="timeline-line-fill"></span></div>
+
+        <div class="timeline-item fade-up" style="--delay:0">
+          <div class="timeline-num">01</div>
+          <div class="timeline-content">
+            <h3>Consultation</h3>
+            <p>We sit down with you — in person or online — to understand your business, your customers, and what "success" looks like for you.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up" style="--delay:1">
+          <div class="timeline-num">02</div>
+          <div class="timeline-content">
+            <h3>Strategy</h3>
+            <p>We map out exactly what your business needs — no more, no less — and build a plan tied to real business outcomes.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up" style="--delay:2">
+          <div class="timeline-num">03</div>
+          <div class="timeline-content">
+            <h3>Design</h3>
+            <p>We craft a look and feel that reflects the quality of what you offer, so customers trust you before they even walk in.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up" style="--delay:3">
+          <div class="timeline-num">04</div>
+          <div class="timeline-content">
+            <h3>Development</h3>
+            <p>We build it — fast, secure, and fully responsive — with regular check-ins so you're never left wondering what's happening.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up" style="--delay:4">
+          <div class="timeline-num">05</div>
+          <div class="timeline-content">
+            <h3>Launch &amp; Grow</h3>
+            <p>We launch, list you on Google Maps &amp; Search, and stay on as your technology partner as your business grows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section class="section team-section" id="team">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Who We Are</span>
+        <h2 class="section-title">Meet The <span class="text-gradient">Team</span></h2>
+        <p class="section-desc">
+          A small, tightly-knit team based in Colombo — which means real accountability,
+          direct communication, and no call centers.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card fade-up" style="--delay:0">
+          <div class="team-avatar-wrap">
+            <img src="https://ui-avatars.com/api/?name=Founder&background=00B894&color=0A0A0A&bold=true&size=256&font-size=0.38" alt="Founder & Strategist portrait" class="team-avatar" loading="lazy">
+          </div>
+          <h3>Founder</h3>
+          <span class="team-role">Founder &amp; Strategist</span>
+          <p>Sets the vision and strategy behind every project, making sure the end result actually grows your business — not just looks good.</p>
+        </div>
+
+        <div class="team-card fade-up" style="--delay:1">
+          <div class="team-avatar-wrap">
+            <img src="https://ui-avatars.com/api/?name=Krishanthan&background=0A0A0A&color=00B894&bold=true&size=256&font-size=0.38" alt="Krishanthan portrait" class="team-avatar" loading="lazy">
+          </div>
+          <h3>Krishanthan</h3>
+          <span class="team-role">Tech Partner</span>
+          <p>Turns strategy into working code — fast, secure, and built to scale with your business as it grows.</p>
+        </div>
+
+        <div class="team-card fade-up" style="--delay:2">
+          <div class="team-avatar-wrap">
+            <img src="https://ui-avatars.com/api/?name=Operations+Partner&background=D4AF37&color=0A0A0A&bold=true&size=256&font-size=0.38" alt="Operations Partner portrait" class="team-avatar" loading="lazy">
+          </div>
+          <h3>Operations</h3>
+          <span class="team-role">Operations Partner</span>
+          <p>Keeps every project on time and on budget, and makes sure clients always know exactly where things stand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / CTA ============ -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-glow" aria-hidden="true"></div>
+    <div class="container contact-inner">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Let's Talk</span>
+        <h2 class="section-title">Ready To Build Your <span class="text-gradient">Digital Ecosystem?</span></h2>
+        <p class="section-desc">
+          Tell us a bit about your business. We'll reply within one business day with next steps —
+          no obligation, no pressure.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form fade-up" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Nimal Perera" required>
+            </div>
+            <div class="form-group">
+              <label for="business">Business Name</label>
+              <input type="text" id="business" name="business" placeholder="e.g. Spice Route Restaurant" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="07X XXX XXXX">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your project</label>
+            <textarea id="message" name="message" rows="4" placeholder="What kind of business do you run, and what do you need help with?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-magnetic btn-lg form-submit">
+            <span>Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+
+        <div class="contact-side fade-up" style="--delay:1">
+          <div class="contact-card">
+            <h3>Direct Contact</h3>
+            <a href="mailto:hello@rootagency.lk" class="contact-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 6L12 13L21 6" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>
+              hello@rootagency.lk
+            </a>
+            <a href="tel:+94770000000" class="contact-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.9V19.9C22 20.7 21.3 21.3 20.5 21.2C9.2 20.5 0.5 11.8 -0.2 0.5C-0.3 -0.3 0.3 -1 1.1 -1H4.1C4.8 -1 5.4 -0.5 5.5 0.2C5.7 1.7 6.1 3.2 6.7 4.6C6.9 5.1 6.8 5.7 6.4 6.1L4.9 7.6C6.4 10.8 9.2 13.6 12.4 15.1L13.9 13.6C14.3 13.2 14.9 13.1 15.4 13.3C16.8 13.9 18.3 14.3 19.8 14.5C20.5 14.6 21 15.2 21 15.9" stroke="currentColor" stroke-width="1.6"/></svg>
+              +94 77 000 0000
+            </a>
+            <div class="contact-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21C12 21 19 15.5 19 10.5C19 6.35786 15.6421 3 12 3C8.35786 3 5 6.35786 5 10.5C5 15.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+              Colombo, Sri Lanka
+            </div>
+          </div>
+
+          <div class="contact-card contact-card-alt">
+            <h3>Find Us Online</h3>
+            <p>ROOT is listed on Google Maps — search "ROOT Digital Agency Colombo" or use the link below.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=ROOT+Digital+Agency+Colombo+Sri+Lanka" target="_blank" rel="noopener" class="btn btn-ghost maps-btn">
+              <span>View on Google Maps</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <span class="brand-mark">◆</span>ROOT<span class="brand-dot">.</span>
+        </a>
+        <p>Digital ecosystems for Colombo's restaurants, retailers, and service businesses. From your first search to your first sale.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=ROOT+Digital+Agency+Colombo+Sri+Lanka" target="_blank" rel="noopener" class="footer-maps-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 21C12 21 19 15.5 19 10.5C19 6.35786 15.6421 3 12 3C8.35786 3 5 6.35786 5 10.5C5 15.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+          Listed on Google Maps — Colombo, Sri Lanka
+        </a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#roots">Our Roots</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <a href="#services">Web Design</a>
+        <a href="#services">Brand Identity</a>
+        <a href="#services">E-Commerce</a>
+        <a href="#services">SEO &amp; Growth</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Get In Touch</h4>
+        <a href="mailto:hello@rootagency.lk">hello@rootagency.lk</a>
+        <a href="tel:+94770000000">+94 77 000 0000</a>
+        <span class="footer-static">Colombo, Sri Lanka</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> ROOT Digital Agency. All rights reserved.</span>
+      <span>Built with roots in Colombo 🇱🇰</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#contact" class="fab-cta" aria-label="Start your project">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+</a>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
